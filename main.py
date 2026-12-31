@@ -12,6 +12,13 @@ Benchmark the winner must meet:
   * a contrast / punchline turn in the final clause
   * first-person bus voice ("I" / "my ...")
   * exactly one sentence
+
+Why bus voice matters: the brief asks why the bus drove past, and the
+funniest honest witness is the bus itself. Scoring therefore rewards
+first-person "I" / "my" lines and penalises generic stock excuses
+(traffic, lateness), so a narrator's apology cannot outscore the
+vehicle confessing in its own voice. Candidate scoring is printed in
+full on every run, making the winning line reproducible and auditable.
 """
 
 import os

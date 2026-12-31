@@ -42,6 +42,12 @@ loudly rather than write a weak line.
 The winner names three specifics — mirror, timetable, brakes — and lands
 its turn in the final clause: you were seen, and outvoted.
 
+## Verification
+
+Verified by running the entrypoint `python3 main.py`: it exits 0 and
+writes exactly one sentence (63 characters) to `/output/entry.txt`
+with file mode `644`.
+
 ## Run it
 
 ```bash
